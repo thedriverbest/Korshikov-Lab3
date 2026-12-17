@@ -1,0 +1,1 @@
+﻿using КоршиковТПБАИ2401Лаба1.Model; namespace КоршиковТПБАИ2401Лаба1.Helper; public class FindRole { readonly int id; public FindRole(int id) {this.id=id;} public bool RolePredicate(Role item)=>item.Id==id; }

@@ -1,0 +1,1 @@
+﻿using System.Windows; using КоршиковТПБАИ2401Лаба1.ViewModel; using КоршиковТПБАИ2401Лаба1.Model; namespace КоршиковТПБАИ2401Лаба1.View; public partial class WindowRole : Window { public WindowRole(RoleViewModel vm){InitializeComponent();DataContext=vm;} }

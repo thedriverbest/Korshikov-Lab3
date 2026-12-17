@@ -1,0 +1,1 @@
+﻿using System.Windows; using КоршиковТПБАИ2401Лаба1.ViewModel; using КоршиковТПБАИ2401Лаба1.Model; namespace КоршиковТПБАИ2401Лаба1.View; public partial class MainWindow : Window { public MainWindow(){InitializeComponent();DataContext=new MainWindowViewModel();} }

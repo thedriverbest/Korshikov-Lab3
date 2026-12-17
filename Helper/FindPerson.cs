@@ -1,0 +1,1 @@
+﻿using КоршиковТПБАИ2401Лаба1.Model; namespace КоршиковТПБАИ2401Лаба1.Helper; public class FindPerson { readonly int id; public FindPerson(int id) {this.id=id;} public bool PersonPredicate(Person item)=>item.Id==id; }

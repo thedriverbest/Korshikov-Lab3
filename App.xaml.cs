@@ -1,0 +1,1 @@
+﻿namespace КоршиковТПБАИ2401Лаба1; public partial class App : System.Windows.Application {}
